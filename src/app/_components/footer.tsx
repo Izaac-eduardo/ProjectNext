@@ -8,37 +8,35 @@ import { FacebookLogo, InstagramLogo, YoutubeLogo } from "@phosphor-icons/react/
 const brands = [
   { name: "Royal Canin", logo: royal },
   { name: "Golden", logo: golden },
-  { name: "Primier", logo: primier },
-  { name: "Formula Natural", logo: natural },
+  { name: "Premier", logo: primier },
+  { name: "Fórmula Natural", logo: natural },
   { name: "Whiskas", logo: whiskas },
-  { name: "Golden", logo: golden },
+
 ];
 
 export function Footer() {
   return (
-    <section className="bg-[#e84c3d] py-16 text-white">
-      <div className="container mc-auto px-4">
+    <section className="bg-[#e84c3d] py-16 text-white ">
+      <div className="container mx-auto px-4">
         <div className="border-b border-white/20 pb-8">
         <h4 className="text-3xl font-semibold mb-8 text-center">Marcas que trabalhamos</h4>
-        <div className="grid grid-cols-2 mb:grid-cols-6 gap-8">
-            {brands.map((item, index) =>(
-                <div key={index} className="bg-white p-4 rounded-lg flex items-center justify-center">
-                    <Image
-                    src={item.logo}
-                    alt={item.name}
-                    width={100}
-                    height={50}
-                    style={
-                        {
-                            width: "auto",
-                        height: "auto"
-                        }
-                    }
-                    className="object-contain"
-                    quality={100}/>
-                </div>
-            ) )}
-        </div>
+        <div className="grid grid-cols-4 md:grid-cols-5 gap-4">
+  {brands.map((item) => (
+    <div
+      key={item.name}
+      className="bg-white p-4 rounded-lg flex items-center justify-center max-md:col-span-2 max-md:last:col-start-2"
+    >
+      <Image
+        src={item.logo}
+        alt={item.name}
+        width={100}
+        height={50}
+        className="object-contain"
+        quality={100}
+      />
+    </div>
+  ))}
+</div>
         </div>
         <footer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12 mt-5">
             <div>
@@ -51,7 +49,7 @@ export function Footer() {
             <div>
                   <h3 className="text-3xl font-semibold mb-2">Contatos</h3>
                 <p>email: teste@email</p>
-                <p>endereço: rua xx, centro, Sao Paulo</p>
+                <p>endereço: rua xx, centro, São Paulo</p>
                 <p>telefone: 44 99999999 </p>
                                 
             </div>

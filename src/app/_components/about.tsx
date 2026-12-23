@@ -33,10 +33,7 @@ export function About() {
         <div className="space-y-6 mt-6">
           <h2 className="text-4xl font-bold">Sobre</h2>
           <p>
-            Until one has loved an animal, a part of one's soul remains
-            unawakened. We believe in it and we believe in easy access to things
-            that are good for our mind, body and spirit. With a clever offering,
-            superb support and a secure checkout you're in good hands.
+            Até que alguém tenha amado um animal, uma parte da sua alma permanece adormecida. Nós acreditamos nisso e acreditamos no fácil acesso a coisas que fazem bem para a nossa mente, corpo e espírito. Com uma oferta inteligente, um suporte excelente e um pagamento seguro, você está em boas mãos
           </p>
           <ul className="space-y-4 ">
             <li className="flex items-center gap-2"><Check className="text-red-500"/> Aberto desde 2006</li>

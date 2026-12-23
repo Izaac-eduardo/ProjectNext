@@ -16,6 +16,9 @@ Landing page responsiva desenvolvida com Next.js, React, TypeScript e Tailwind C
 
 **[Acessar o projeto](https://project-next-blue.vercel.app/)**
 
+<img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/514b3255-9b5b-44e3-ab64-46128acb422b" />
+
+
 </div>
 
 <!-- TODO(CAPA): capturar a página inicial da aplicação publicada em resolução desktop.
@@ -71,7 +74,15 @@ Salvar em docs/images/readme/mobile/ e ativar o bloco somente quando as imagens 
   &nbsp;
   <img width="30%" alt="Seção de depoimentos no celular" src="./docs/images/readme/mobile/depoimentos.webp" />
 </p>
--->
+--> 
+<img width="330" height="819" alt="image" src="https://github.com/user-attachments/assets/da842438-f53f-40ee-853f-5f11ff7da8a4" />
+<img width="330" height="821" alt="image" src="https://github.com/user-attachments/assets/a9ea666f-9f09-450b-8500-f7aa46b35106" />
+<img width="330" height="824" alt="image" src="https://github.com/user-attachments/assets/97bb8f43-c895-402d-8892-f42d4c7214bd" />
+
+
+
+
+
 
 ## Funcionalidades
 
@@ -119,6 +130,8 @@ ProjectNext/
 ```
 
 As seções visuais são compostas em uma única página pelo App Router. Os componentes que utilizam interações de carrossel e animações executam no cliente.
+<img width="1904" height="908" alt="image" src="https://github.com/user-attachments/assets/2c5517d7-acb6-4573-b1b0-0f737e154f27" />
+
 
 ## Como executar
 
